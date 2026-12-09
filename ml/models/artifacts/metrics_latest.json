@@ -1,0 +1,31 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at_utc": "2026-12-09T12:24:19.514037+00:00",
+  "dataset_source": "synthetic_verification_baseline",
+  "train_samples": 2250,
+  "test_samples": 750,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.0,
+  "confusion_matrix": {
+    "tn": 600,
+    "fp": 0,
+    "fn": 0,
+    "tp": 150
+  },
+  "avg_inference_latency_ms": 0.0749,
+  "throughput_flows_per_sec": 13351.0,
+  "top_features": {
+    "packets_per_sec": 0.20681,
+    "bytes_per_sec": 0.17396,
+    "syn_count": 0.15456,
+    "rst_count": 0.1346,
+    "fwd_packets": 0.12176,
+    "bwd_bytes": 0.06671,
+    "pkt_len_std": 0.04637,
+    "pkt_len_mean": 0.04635
+  }
+}
